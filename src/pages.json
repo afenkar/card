@@ -1,0 +1,86 @@
+{
+  "pages": [
+    {
+      "path": "pages/decks/index",
+      "style": {
+        "navigationBarTitleText": "卡组"
+      }
+    },
+    {
+      "path": "pages/study-hub/index",
+      "style": {
+        "navigationBarTitleText": "学习"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/deck-detail/index",
+      "style": {
+        "navigationBarTitleText": "卡组详情"
+      }
+    },
+    {
+      "path": "pages/deck-edit/index",
+      "style": {
+        "navigationBarTitleText": "编辑卡组"
+      }
+    },
+    {
+      "path": "pages/card-edit/index",
+      "style": {
+        "navigationBarTitleText": "编辑卡片"
+      }
+    },
+    {
+      "path": "pages/study/index",
+      "style": {
+        "navigationBarTitleText": "学习中",
+        "navigationBarBackgroundColor": "#6366f1",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/study-finish/index",
+      "style": {
+        "navigationBarTitleText": "学习完成"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "问答卡片",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F3F4F6"
+  },
+  "tabBar": {
+    "color": "#9CA3AF",
+    "selectedColor": "#6366F1",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/decks/index",
+        "text": "卡组",
+        "iconPath": "static/tabbar/decks.png",
+        "selectedIconPath": "static/tabbar/decks-active.png"
+      },
+      {
+        "pagePath": "pages/study-hub/index",
+        "text": "学习",
+        "iconPath": "static/tabbar/study.png",
+        "selectedIconPath": "static/tabbar/study-active.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "static/tabbar/mine.png",
+        "selectedIconPath": "static/tabbar/mine-active.png"
+      }
+    ]
+  }
+}
